@@ -1409,6 +1409,58 @@ footer p {
 .fade-on-scroll { opacity:1; transform:none; }
 .faq-item a { overflow-wrap:anywhere; }
 
+.page-ad {
+  width: calc(100% - 16px);
+  margin-inline: auto;
+}
+
+.article-content .page-ad {
+  position: relative;
+  left: 50%;
+  width: min(100% + 72px, 100vw - 16px);
+  margin-inline: 0;
+  transform: translateX(-50%);
+}
+
+.page-ad:not([data-banner-rendered]) {
+  height: 0;
+  overflow: clip;
+}
+
+.page-ad[data-banner-rendered] {
+  margin-block: 24px;
+}
+
+.page-ad-label {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.page-ad-creative {
+  position: relative;
+  width: min(100%, var(--banner-width));
+  height: var(--banner-height);
+  margin-inline: auto;
+  overflow: clip;
+}
+
+.ad-privacy-settings:has(button:not([hidden])) {
+  margin-block: 16px;
+}
+
+.ad-privacy-settings button {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: var(--blue);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 /* Article library: compact reading list with progressively enhanced controls. */
 .article-index-section .section-heading { margin-bottom:32px; }
 .article-index-section h1 { font-size:clamp(2.2rem,4vw,3.4rem); max-width:850px; }

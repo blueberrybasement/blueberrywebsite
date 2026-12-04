@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Terms of Use | Meeting Mayhem - Blueberry Basement</title>
@@ -25,6 +25,7 @@
     <script src="/js/site-components.js" defer></script>
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="terms"><nav aria-label="Menu"><a href="/pl/">Strona główna</a></nav></site-header>
@@ -76,6 +77,7 @@
             <p>If you have any questions or suggestions about the Terms and Conditions, please do not hesitate to contact the Service Provider at <a href="mailto:contact@blueberrybasement.com">contact@blueberrybasement.com</a>.</p>
         </section>
     </div>
+    <aside class="page-ad" data-playgama-banner="Reklama" aria-label="Reklama" inert></aside>
     <site-footer><footer><div class="container footer-links"><a href="/pl/">Strona główna</a><a href="/pl/minit-games.html">Minit Games</a><a href="/pl/articles/">Artykuły</a><a href="/pl/privacy.html">Polityka prywatności</a><a href="/pl/terms.html">Warunki korzystania</a><a href="mailto:contact@blueberrybasement.com">contact@blueberrybasement.com</a></div></footer></site-footer>
 
     <script src="/js/main.js" defer></script>

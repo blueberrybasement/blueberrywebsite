@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -59,6 +59,7 @@
     <link rel="alternate" hreflang="x-default" href="https://blueberrybasement.com/articles/how-to-solve-overlapping-meeting-puzzles.html">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -101,6 +102,7 @@
                     <p>A locked meeting divides the available time into gaps on either side. You cannot make a continuous destination by dragging the locked event away. Check whether each movable meeting fits entirely before or after that boundary.</p>
                     <p>If neither gap works, inspect the other days. A boundary on one day does not prevent an unlocked meeting from moving to another day shown on the calendar.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Advertisement" aria-label="Advertisement" inert></aside>
                     <h2>Check whether the day is overloaded</h2>
                     <p>When a day looks impossible, add up the durations of its meetings, including locked ones. If their total is greater than that day’s displayed capacity, rearranging them within that day cannot remove every overlap. At least one movable meeting must use another day.</p>
                     <p>The reverse is not a guarantee. Even when the total duration fits, locked events may split free time into gaps that are too small for the remaining blocks. Total capacity is a quick check; the actual shape of the gaps still matters.</p>

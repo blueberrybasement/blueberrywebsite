@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -60,6 +60,7 @@
     <meta property="og:locale" content="pl_PL">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -99,6 +100,7 @@
                     <p>Porażka przerywa trwającą serię zwycięstw. System zadań dziennych zapisuje jednak także najlepszą serię danego dnia. Jeśli wymagana seria została już zaliczona, późniejsza porażka nie odbiera osiągnięcia ani prawa do odebrania nagrody.</p>
                     <p>Bieżąca seria i najlepsza seria dnia to dwie różne rzeczy. Zamiast zakładać, że ostatnia porażka skasowała dzisiejsze postępy, sprawdź, czy zadanie jest już oznaczone jako wykonane.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Reklama" aria-label="Reklama" inert></aside>
                     <h2>Dzienny reset następuje o północy UTC</h2>
                     <p>Zadania dzienne w grze mobilnej opierają się na dacie według UTC. Północ UTC może wypaść przed północą lub po północy w Twojej strefie czasowej. Reset może więc nastąpić o innej godzinie czasu lokalnego, niż się spodziewasz.</p>
                     <p>Odbierz nagrody za wykonane zadania, zanim zmieni się dzień według UTC. Wraz z początkiem nowego dnia liczniki zadań dziennych są resetowane. Zadanie dzienne wyznacza cel rozgrywki; nie oznacza, że Meeting Mayhem codziennie udostępnia jedną unikatową łamigłówkę kalendarzową.</p>

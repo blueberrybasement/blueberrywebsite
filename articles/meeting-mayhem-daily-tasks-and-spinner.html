@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -59,6 +59,7 @@
     <link rel="alternate" hreflang="x-default" href="https://blueberrybasement.com/articles/meeting-mayhem-daily-tasks-and-spinner.html">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -98,6 +99,7 @@
                     <p>A failure ends your current consecutive-win run. Daily task tracking also keeps your best run for the day. If you have already achieved the consecutive-win objective, a later failure does not erase that achievement before you claim its reward.</p>
                     <p>These are separate ideas: the streak you are currently building and the best streak you have already reached. When checking a task, look at whether its objective is complete rather than treating a recent failure as proof that all of today’s progress has disappeared.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Advertisement" aria-label="Advertisement" inert></aside>
                     <h2>The daily reset uses UTC</h2>
                     <p>The mobile game uses the UTC calendar date for daily tasks. UTC midnight may occur before or after midnight in your local time zone. A task refresh can therefore happen at a different local hour from the one you expect.</p>
                     <p>Claim completed daily rewards before that rollover. The new day brings a fresh set of daily progress counters. A daily task is a goal attached to your play; it does not mean that Meeting Mayhem necessarily supplies one unique calendar puzzle for each date.</p>

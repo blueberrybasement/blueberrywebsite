@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -60,6 +60,7 @@
     <meta property="og:locale" content="pl_PL">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -99,6 +100,7 @@
                     <p>Zablokowanego spotkania nie można przesunąć zwykłym przeciągnięciem. Jego pozycja na stałe rozdziela czas przed nim i po nim. Przesunięcie pozostałych spotkań nie połączy tych części w jedno dłuższe okno.</p>
                     <p>Ta sama długość zajętego czasu daje różne zagadki w zależności od położenia bloku. Stałe wydarzenie przy krawędzi zostawia inny układ wolnych okien niż wydarzenie pośrodku dnia. Od tego zależy, jak długie spotkania da się zmieścić bez kolizji.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Reklama" aria-label="Reklama" inert></aside>
                     <h2>Niektóre ruchy zależą od innych</h2>
                     <p>Spotkanie może potrzebować terminu zajętego przez inny ruchomy blok. Najpierw trzeba znaleźć miejsce dla tego drugiego spotkania. Planowanie obejmuje wtedy całą sekwencję przestawień, a nie jedną oderwaną decyzję.</p>
                     <p>Spotkanie, które początkowo nie koliduje z żadnym innym, też może być częścią tej sekwencji. To, że na początku wygląda na dobrze ustawione, nie znaczy, że powinno zostać tam do końca. Jego termin może być potrzebny blokowi, który ma mniej alternatyw.</p>

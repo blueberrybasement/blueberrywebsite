@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -59,6 +59,7 @@
     <link rel="alternate" hreflang="x-default" href="https://blueberrybasement.com/articles/what-makes-scheduling-puzzles-difficult.html">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -98,6 +99,7 @@
                     <p>A locked meeting cannot be moved by ordinary dragging. Its position divides the surrounding time into fixed regions. Moving other meetings does not join those regions into a single larger gap.</p>
                     <p>The same amount of occupied time can produce different puzzles depending on its position. A fixed event near a boundary leaves one shape of free space; a fixed event in the middle leaves another. That distinction affects which durations can be placed without conflicts.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Advertisement" aria-label="Advertisement" inert></aside>
                     <h2>Some moves depend on other moves</h2>
                     <p>A meeting may need a destination currently occupied by a different unlocked meeting. That second meeting needs somewhere to go first. Planning now involves a sequence of placements instead of one isolated choice.</p>
                     <p>A currently non-overlapping meeting can be part of that sequence. It is not necessarily settled forever just because it looks correct at the start. Its space may be needed by a block with fewer alternatives.</p>

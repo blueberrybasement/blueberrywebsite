@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -59,6 +59,7 @@
     <link rel="alternate" hreflang="x-default" href="https://blueberrybasement.com/articles/designing-meeting-mayhem-puzzles.html">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -98,6 +99,7 @@
                     <p>At work, arranging a meeting involves people and their availability. Meeting Mayhem keeps the spatial scheduling problem and gives it a defined finish. When the meetings no longer overlap, the board is solved.</p>
                     <p>This makes the calendar more than a visual theme. Event lengths and occupied time shape the available moves. An unlocked meeting can move to another day, while a fixed event forces the player to plan around it. Those are the decisions at the centre of the game.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Advertisement" aria-label="Advertisement" inert></aside>
                     <h2>Developing the game toward hybrid-casual</h2>
                     <p>As the idea developed, the direction shifted from a casual puzzle toward a hybrid-casual mobile game. The familiar drag-and-drop puzzle remained at the centre, with additional systems around level play.</p>
                     <p>Two additions were the Lucky Spinner and daily tasks. The spinner adds a reward interaction. Daily tasks give players goals alongside solving calendar boards. They provide more to do across sessions while leaving the puzzle’s objective intact.</p>

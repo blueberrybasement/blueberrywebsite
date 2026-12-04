@@ -2,7 +2,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://playgama.com/ads/ https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.googletagmanager.com https://*.google-analytics.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com https://api.playgama.com https://ssp.playgama.com https://fundingchoicesmessages.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-src 'self' https://playgama.com/ads-api/bot-check https://fundingchoicesmessages.google.com; media-src 'self' https://playgama.com/ads/static/media/">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9VYH4NCNHG"></script>
@@ -60,6 +60,7 @@
     <meta property="og:locale" content="pl_PL">
     <link rel="stylesheet" href="/css/site-language.css">
     <script src="/js/site-language.js" defer></script>
+    <script src="/js/playgama-banners.js" defer></script>
 </head>
 <body>
     <site-header active="articles"></site-header>
@@ -104,6 +105,7 @@
                     </ul>
                     <p>Po upuszczeniu kafelka spotkania nadal mogą na siebie zachodzić. Samo przesunięcie kafelka nie usuwa kolizji. Na poziomie z limitem ruchów warto pomyśleć, jakie możliwości otworzy ten ruch, zanim skończą się kolejne.</p>
 
+                    <aside class="page-ad" data-playgama-banner="Reklama" aria-label="Reklama" inert></aside>
                     <h2>Dlaczego wolna luka nie zawsze wystarczy</h2>
                     <p>Ilość wolnego czasu to nie to samo co miejsce na konkretne spotkanie. Dwie osobne półgodzinne luki nie dadzą ciągłej godziny na godzinne spotkanie. Zablokowane wydarzenie między nimi dzieli wolny czas, a przeciągnięcie nie rozbije spotkania na części.</p>
                     <p>Dlatego pierwszy wolny termin nie zawsze jest najlepszy. Krótkie spotkanie może pasować do kilku luk, a dłuższe tylko do jednej. Jeśli ta jedyna luka zniknie za wcześnie, dłuższego spotkania nie będzie gdzie wstawić.</p>

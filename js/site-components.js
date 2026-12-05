@@ -1,29 +1,16 @@
 const polishSite = document.documentElement.lang === "pl";
 const siteText = (en, pl) => polishSite ? pl : en;
 const localePath = (path) => polishSite ? "/pl" + path : path;
+const localSiteRoot = window.location.protocol === "file:"
+    ? new URL("../", document.currentScript.src)
+    : null;
 
 const sitePath = path => {
-    if (window.location.protocol !== "file:") {
-        return path;
-    }
+    if (!localSiteRoot) return path;
 
-    const currentPath = window.location.pathname.replace(/\\/g, "/");
-    const prefix = currentPath.includes("/articles/") ? "../" : "";
-    const cleanPath = path.replace(/^\//, "");
-
-    if (cleanPath === "") {
-        return `${prefix}index.html`;
-    }
-
-    if (cleanPath === "#faq") {
-        return `${prefix}index.html#faq`;
-    }
-
-    if (cleanPath === "articles/") {
-        return `${prefix}articles/index.html`;
-    }
-
-    return `${prefix}${cleanPath}`;
+    const target = new URL(path.slice(1), localSiteRoot);
+    if (target.pathname.endsWith("/")) target.pathname += "index.html";
+    return target.href;
 };
 
 class SiteHeader extends HTMLElement {

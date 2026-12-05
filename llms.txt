@@ -4,12 +4,12 @@
 
 Blueberry Basement is an indie label by Szymon Borowka. Blueberry Basement also creates short-form games for Minit Games as @blueberrybasement. This static site is the public home for its games: it summarizes gameplay, shows screenshots, answers common questions, links to the official Play Store listing, and hosts privacy and terms pages linked from the app.
 
-The site is English-only. Meeting Mayhem is available for Android through the official Google Play listing below.
+The site has English and Polish editions. Meeting Mayhem is available for Android through the official Google Play listing below.
 
 ## Site
 
 - [Meeting Mayhem landing page](https://blueberrybasement.com/): Game overview, screenshots, features, common questions, and the official Android download link.
-- [Articles](https://blueberrybasement.com/articles/): Guides to Meeting Mayhem rules and scheduling puzzle strategy, plus the story behind the mobile game.
+- [Articles](https://blueberrybasement.com/articles/) and [Artykuły](https://blueberrybasement.com/pl/articles/): Game guides, Android puzzle comparisons, and browser games in English and Polish.
 - [Calendar Puzzle Games: How Scheduling Puzzles Work](https://blueberrybasement.com/articles/calendar-puzzle-game.html): Defines scheduling puzzles, explains Meeting Mayhem rules and calendar limits, and distinguishes digital scheduling from physical calendar puzzles.
 - [10 Free Android Puzzle Games for Short Sessions](https://blueberrybasement.com/articles/free-android-puzzle-games-short-sessions.html): Top 10 list of quick-play Android puzzle games, including Flow Free, Two Dots, Unblock Me, Meeting Mayhem, Sudoku.com, Infinity Loop, Blockudoku, Brain It On!, Puzzledom, and KAMI 2.
 - [Free Android Puzzle Games with Daily Challenges and Missions](https://blueberrybasement.com/articles/free-android-puzzle-games-daily-challenges.html): Compare five Android puzzle games with daily boards, regular-level missions and rotating events.
@@ -21,6 +21,15 @@ The site is English-only. Meeting Mayhem is available for Android through the of
 
 - [Meeting Mayhem Daily Tasks and Lucky Spinner Explained](https://blueberrybasement.com/articles/meeting-mayhem-daily-tasks-and-spinner.html): How task progress differs from claimed rewards, what a UTC reset means, and where the Lucky Spinner fits into mobile play.
 - [What Makes a Scheduling Puzzle Difficult?](https://blueberrybasement.com/articles/what-makes-scheduling-puzzles-difficult.html): Why a crowded calendar is not always a hard puzzle, and how duration, locked events and connected moves shape difficulty.
+
+- [Free Offline Puzzle Games for Android](https://blueberrybasement.com/articles/free-offline-puzzle-games-android.html) ([Polski](https://blueberrybasement.com/pl/articles/free-offline-puzzle-games-android.html)): Compare five Android puzzle games with offline boards, from sliding blocks to word searches.
+- [Free Android Puzzle Games Without Ads](https://blueberrybasement.com/articles/free-android-puzzle-games-without-ads.html) ([Polski](https://blueberrybasement.com/pl/articles/free-android-puzzle-games-without-ads.html)): Four ad-free Android puzzle games with clear details on tips, purchases, and daily limits.
+- [Android Puzzle Games You Can Pause and Resume Mid-Level](https://blueberrybasement.com/articles/android-puzzle-games-pause-resume.html) ([Polski](https://blueberrybasement.com/pl/articles/android-puzzle-games-pause-resume.html)): Four Android games that save unfinished puzzles and a quick check for what returns when you reopen the app.
+- [Free Physics Puzzle Games for Android](https://blueberrybasement.com/articles/free-physics-puzzle-games-android.html) ([Polski](https://blueberrybasement.com/pl/articles/free-physics-puzzle-games-android.html)): Compare three Android physics puzzlers by what you control: drawn objects, swinging candy or flowing water.
+- [Relaxing Android Puzzle Games Without Timers](https://blueberrybasement.com/articles/android-puzzle-games-without-timers.html) ([Polski](https://blueberrybasement.com/pl/articles/android-puzzle-games-without-timers.html)): Four games for thinking at your own pace, with the exact modes to choose and the other limits to watch for.
+- [Match-3 Renovation Games with Recurring Events](https://blueberrybasement.com/articles/match-3-renovation-games-recurring-events.html) ([Polski](https://blueberrybasement.com/pl/articles/match-3-renovation-games-recurring-events.html)): Compare a weekly tournament, a daily win streak and a weekly team goal across three makeover games.
+- [Free Logic Puzzles for Your Phone With No App to Install](https://blueberrybasement.com/articles/free-mobile-browser-logic-puzzles.html) ([Polski](https://blueberrybasement.com/pl/articles/free-mobile-browser-logic-puzzles.html)): Try five logic puzzles in your phone browser, with first moves for seating goblins, joining islands and untangling a calendar.
+- [Short Action-Puzzle Games to Play in Your Browser](https://blueberrybasement.com/articles/short-action-puzzle-browser-games.html) ([Polski](https://blueberrybasement.com/pl/articles/short-action-puzzle-browser-games.html)): Match moving robots, count sheared sheep or finish a timed verification. Get a first-round plan for three browser games.
 
 ## Policies
 
@@ -64,6 +73,13 @@ Blueberry Basement publishes short browser puzzles and arcade games on Minit Gam
 - [Goblin Desks on Minit Games](https://play.minit.games/play/imtg79txws): Seat one goblin in each row, column and department.
 - [Basket Shift on Minit Games](https://play.minit.games/play/huwuxvb3o5): Watch the four chutes and tap below the egg that will arrive first.
 - [Magnet Magic on Minit Games](https://play.minit.games/play/qdexvtq08j): Each magnet pulls matching gems toward its edge of the board.
+
+- [Tiny Disaster Moves on Minit Games](https://play.minit.games/play/bpwv4cos5e): Slide and rotate sofas to fit their outlines. Look for an empty corner where a sofa can turn before you send it down a narrow corridor.
+- [Coil Garden on Minit Games](https://play.minit.games/play/tut3mypelx): Tap a snake whose path straight ahead is clear. Follow the heads to work out which snakes are blocking the others, then free the whole garden.
+- [Last Stop Kitchen on Minit Games](https://play.minit.games/play/huq8z9qd73): Tap the front ingredient in each drawer to fill the passengers’ orders. Use the spare saucers to set ingredients aside and reach what’s behind them.
+- [Undertow Bay on Minit Games](https://play.minit.games/play/x70gnz9l5c): Drag to steer a hole around the harbour. Swallow small objects first, then loop back for bigger ones once the hole has grown.
+- [Fossil Frame on Minit Games](https://play.minit.games/play/yeg4vbe41t): Look around from a moving train and frame dinosaurs with the viewfinder. In Copper Narrows, photograph five different raptors before the ride ends.
+- [Dino Riders on Minit Games](https://play.minit.games/play/s7lzmwcbhq): Steer through gates to grow your herd and collect relics. Fights cost riders, so pick a route that leaves enough of them for the final boss.
 
 ## +1 Dino per Click!
 

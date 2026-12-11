@@ -4,7 +4,10 @@ sourcefiles/
 Site Analysis/
 
 # Local configuration and credentials
+/AGENTS.md
+/.agents/
 .codex/
+/.aws/
 .env
 .env.*
 !.env.example

@@ -1,6 +1,6 @@
 # Blueberry Basement - Android and Minit Games
 
-> Meeting Mayhem is a free calendar scheduling puzzle game for Android on Google Play: slide meetings into open time slots, clear overlaps, solve schedule puzzles, use power-ups, and complete daily tasks in short sessions.
+> Meeting Mayhem is a free Android calendar puzzle on Google Play. Clear meeting clashes across 550 levels. Keep a break free or meet a move target to earn minutes for six office rooms and unlock nine stickers.
 
 Blueberry Basement is an indie label by Szymon Borowka. Blueberry Basement also creates short-form games for Minit Games as @blueberrybasement. This static site is the public home for its games: it summarizes gameplay, shows screenshots, answers common questions, links to the official Play Store listing, and hosts privacy and terms pages linked from the app.
 
@@ -16,10 +16,10 @@ The site has English and Polish editions. Meeting Mayhem is available for Androi
 - [How to Solve Visual Deduction Puzzles](https://blueberrybasement.com/articles/how-to-solve-visual-deduction-puzzles.html): Learn to scan for one trait, rule out lookalikes and check exact matches with a worked example from Bot Clue.
 - [Quick Browser Games for a 5-Minute Break](https://blueberrybasement.com/articles/quick-browser-games-five-minute-break.html): Play Cat Crossing, Rainbow Roll or Meeting Mayhem in the browser and find a good place to stop.
 - [How to Solve Overlapping Meeting Puzzles](https://blueberrybasement.com/articles/how-to-solve-overlapping-meeting-puzzles.html): Strategy for comparing continuous gaps, respecting locked events, moving meetings across days, and freeing scarce destinations.
-- [Meeting Mayhem Gameplay Guide](https://blueberrybasement.com/articles/meeting-mayhem-gameplay-guide.html): Android controls, fixed meeting duration, calendar limits, win condition, single-step Undo, and an overview of daily tasks and the Lucky Spinner.
-- [How a Crowded Work Calendar Inspired Meeting Mayhem](https://blueberrybasement.com/articles/designing-meeting-mayhem-puzzles.html): How a heavily filled work calendar inspired the game and how daily tasks and the Lucky Spinner supported its hybrid-casual direction.
+- [Meeting Mayhem Gameplay Guide](https://blueberrybasement.com/articles/meeting-mayhem-gameplay-guide.html): Android controls, clearing clashes, bonus goals, the time bank, office furniture, stickers and power-ups.
+- [How a Crowded Work Calendar Inspired Meeting Mayhem](https://blueberrybasement.com/articles/designing-meeting-mayhem-puzzles.html): How a crowded work calendar inspired the game and how saved breaks became office upgrades.
 
-- [Meeting Mayhem Daily Tasks and Lucky Spinner Explained](https://blueberrybasement.com/articles/meeting-mayhem-daily-tasks-and-spinner.html): How task progress differs from claimed rewards, what a UTC reset means, and where the Lucky Spinner fits into mobile play.
+- [Meeting Mayhem Daily Tasks, Spins and Weekly Rewards](https://blueberrybasement.com/articles/meeting-mayhem-daily-tasks-and-spinner.html): Seven stamps, task progress, five weekly rewards, daily spins and UTC resets.
 - [What Makes a Scheduling Puzzle Difficult?](https://blueberrybasement.com/articles/what-makes-scheduling-puzzles-difficult.html): Why a crowded calendar is not always a hard puzzle, and how duration, locked events and connected moves shape difficulty.
 
 - [Free Offline Puzzle Games for Android](https://blueberrybasement.com/articles/free-offline-puzzle-games-android.html) ([Polski](https://blueberrybasement.com/pl/articles/free-offline-puzzle-games-android.html)): Compare five Android puzzle games with offline boards, from sliding blocks to word searches.
@@ -48,7 +48,7 @@ The site has English and Polish editions. Meeting Mayhem is available for Androi
 
 ## Minit Games
 
-Blueberry Basement publishes short browser puzzles and arcade games on Minit Games. The Minit adaptation of Meeting Mayhem is separate from its Android app; Android daily tasks, spinner and progression are not features of the Minit edition. Each play link below opens a particular published Post, whose challenge may differ from other Posts of the same game.
+Blueberry Basement publishes short browser puzzles and arcade games on Minit Games. The Minit adaptation of Meeting Mayhem is separate from its Android app; Android office rooms, stickers, daily tasks, spinner and progression are not features of the Minit edition. Each play link below opens a particular published Post, whose challenge may differ from other Posts of the same game.
 
 - [Our Minit Games](https://blueberrybasement.com/minit-games.html): Game collection and official play links.
 - [Meeting Mayhem on Minit Games](https://play.minit.games/play/lcdt02oz14): Move meetings, work around locked events and clear calendar overlaps. A compact adaptation of our Android puzzle game.

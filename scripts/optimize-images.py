@@ -6,12 +6,13 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 ASSETS = {
-    'assets/game/feature-2026.jpg': ([640, 1024], 86),
+    'assets/game/feature-2026.jpg': ([640, 1024, 1920], 76),
     'assets/game/vertical-feature-2026.jpg': ([480, 760, 941], 86),
     'assets/game/meeting-mayhem-logo-2026.png': ([164, 328, 492], 90),
     'assets/minit/collection.jpg': ([600, 1200], 86),
-    **{f'assets/game/screenshots/{name}.png': ([480, 960, 1672], 90)
-       for name in ['sort-the-schedule', 'resolve-all-overlaps', 'daily-tasks', 'daily-spinner']},
+    **{f'assets/game/screenshots/{locale}{name}.png': ([480, 960, 1672], 90)
+       for locale in ('', 'pl/')
+       for name in ['sort-the-schedule', 'resolve-all-overlaps', 'daily-tasks', 'daily-spinner', 'office', 'stickers', 'result']},
 }
 
 if __name__ == '__main__':
